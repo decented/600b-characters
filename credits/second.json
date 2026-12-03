@@ -1,0 +1,14 @@
+{
+  "name": "darren",
+  "char_id": "darren",
+  "source": {
+    "slot": "model",
+    "url": "https://blossom.bimcvp.com/7fc95566725d1f363519d2b8423b4b82532c11d172513744875e76260fbf3c27",
+    "sha256": "7fc95566725d1f363519d2b8423b4b82532c11d172513744875e76260fbf3c27",
+    "bytes": 27801796,
+    "type": "model/gltf-binary"
+  },
+  "credit": "600 Billion Bitcoin council character artwork, adapted with permission for Pecking Order",
+  "source_index": "https://join.600.wtf/blossom-index.json",
+  "derived": "auto-rigged, decimated to 10k triangles, base colour at 1024 px, seated Ride plus Run and Buck clips (tools/build-riders.sh)"
+}

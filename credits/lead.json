@@ -1,0 +1,21 @@
+{
+  "name": "rootzoll",
+  "char_id": "rootzoll",
+  "credit": "rootzoll, community character from https://join.600.wtf/",
+  "source_index": "https://join.600.wtf/blossom-index.json",
+  "source_slot": "model",
+  "source_url": "https://blossom.bimcvp.com/81189f292bd92f6c24e3de9bd1c2ada7d6099bf2cb94e46a381b62f94836aa8b",
+  "source_sha256": "81189f292bd92f6c24e3de9bd1c2ada7d6099bf2cb94e46a381b62f94836aa8b",
+  "derived": "auto-rigged, decimated to 10k triangles, seated Ride clip posed on the rigged Nostrich (hips on the saddle, thighs over the back, shins down the flanks in front of the wings, hands on the sides of the neck at its swell; IK at points in anchor_saddle space; placed at anchor_saddle + (0, 0.3189, 0), scale 1.21), base colour only at 1024 px (ride_nostrich.py)",
+  "clip": "Ride",
+  "pecking_order_adaptation": {
+    "tool": "tools/jockey_actions.py",
+    "clips": [
+      "Ride",
+      "Run",
+      "Buck"
+    ],
+    "mount": "Copper Kite, Salt Heron and Cinder Runner",
+    "seat": "Animated saddle anchor, local lift 0.12, scale 1.13. Forward reach and wider knee angle for the folded wings."
+  }
+}
